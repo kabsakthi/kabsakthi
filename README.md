@@ -5,7 +5,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Kabilan+%F0%9F%91%8B;Full-Stack+Dev+%7C+AI+Engineer+%7C+Cloud+Builder;Building+HireMate+%E2%80%94+AI+Resume+%2B+ATS+SaaS;Turning+Ideas+into+Scalable+Products+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=kabsakthi&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/kabsakthi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kabilan--kabsakthi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/kabilan-kabsakthi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kabilan--kabsakthi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kabilan-kabsakthi-1a3bba2b9)
 [![Email](https://img.shields.io/badge/Email-kabsakthi1105%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kabsakthi1105@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-kabsakthi-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/kabsakthi)
 
@@ -23,7 +23,7 @@ class Kabilan:
         self.name        = "Kabilan S"
         self.location    = "Chennai, India 🇮🇳"
         self.degree      = "B.Tech in Information Technology (2022–2026)"
-        self.cgpa        = 7.27
+        self.cgpa        = 7.41
 
         self.stack = [
             "HTML", "CSS", "JavaScript",
@@ -60,7 +60,6 @@ print(me.motto())
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -69,22 +68,19 @@ print(me.motto())
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-00897B?style=flat-square&logo=google&logoColor=white)
 ![NLP](https://img.shields.io/badge/NLP-8B5CF6?style=flat-square&logo=buffer&logoColor=white)
 
 **Cloud & DevOps**
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 **Databases & Tools**
 
 ![Firebase Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
@@ -202,7 +198,7 @@ print(me.motto())
 | Project | Stack | Highlights |
 |:-------:|:-----:|:----------:|
 | 🤖 [**HireMate**](https://github.com/kabsakthi) — AI Resume Builder & ATS | `Python` `FastAPI` `Flutter Web` `Firebase` `HTML/CSS/JS` | SaaS platform with AI-powered ATS scoring, keyword extraction & resume parsing · Dynamic templates with real-time preview · Firebase auth + cloud DB |
-| 🎵 [**AirSwift**](https://github.com/kabsakthi) — Music Controller App | `JavaScript` `HTML` `CSS` | Cross-platform responsive music control interface · Real-time audio playback with optimised performance · Intuitive UX with clear feedback mechanisms |
+| 🎵 [**AirSwift**](https://github.com/kabsakthi) — Hand Gesture Music Controller | `Python` `OpenCV` `MediaPipe` | Control music with hand gestures — volume up/down, next/previous track · Real-time hand tracking using computer vision · No physical input needed, fully gesture-driven |
 
 </div>
 
@@ -214,7 +210,7 @@ print(me.motto())
 
 | # | Achievement | Details |
 |:-:|:-----------:|:-------:|
-| 🎓 | **B.Tech — Information Technology** | Dr. M.G.R. Educational & Research Institute · CGPA: **7.27** · 2022–2026 |
+| 🎓 | **B.Tech — Information Technology** | Dr. M.G.R. Educational & Research Institute · CGPA: **7.41** · 2022–2026 |
 | 🤖 | **GenAI & Data Analytics Simulation** | Tata Group × Forage · Completed Mar 2026 |
 | 💼 | **Technology Job Simulation** | Deloitte × Forage · Completed Mar 2026 |
 | 🏦 | **Technology Job Simulation** | Lloyds Banking Group × Forage · Completed Mar 2026 |
@@ -233,7 +229,7 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |:------:|:-----------:|:----:|:-----:|
-| B.Tech in Information Technology | Dr. M.G.R. Educational and Research Institute, Chennai | 2022 – 2026 | CGPA: **7.27** |
+| B.Tech in Information Technology | Dr. M.G.R. Educational and Research Institute, Chennai | 2022 – 2026 | CGPA: **7.41** |
 
 </div>
 
@@ -258,7 +254,7 @@ print(me.motto())
 
 **Let's connect and build something awesome together!**
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kabilan-kabsakthi)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kabilan-kabsakthi-1a3bba2b9)
 [![Email](https://img.shields.io/badge/Send%20me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kabsakthi1105@gmail.com)
 [![GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kabsakthi)
 
